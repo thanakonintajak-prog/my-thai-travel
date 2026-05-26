@@ -1,4 +1,526 @@
-# Craft 2 Storage (https://craftcms.com/support/craft-storage-gitignore)
-# not necessary for Craft 3 (https://github.com/craftcms/craft/issues/26)
-/craft/storage/*
-!/craft/storage/rebrand
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>เที่ยวไทย — 10 จังหวัดที่ไม่ควรพลาด</title>
+<link href="https://fonts.googleapis.com/css2?family=Sarabun:wght@300;400;600&family=Playfair+Display:ital,wght@0,700;1,400&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --bg: #faf9f6;
+    --ink: #1a1a18;
+    --muted: #6b6b65;
+    --accent: #c8913a;
+    --line: #e4e2db;
+    --card-bg: #ffffff;
+  }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    background: var(--bg);
+    color: var(--ink);
+    font-family: 'Sarabun', sans-serif;
+    font-weight: 300;
+    line-height: 1.8;
+    font-size: 16px;
+  }
+
+  /* NAV */
+  nav {
+    position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+    display: flex; justify-content: space-between; align-items: center;
+    padding: 20px 60px;
+    background: rgba(250,249,246,0.92);
+    backdrop-filter: blur(8px);
+    border-bottom: 1px solid var(--line);
+  }
+  .nav-logo {
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    font-size: 1.2rem;
+    color: var(--ink);
+    text-decoration: none;
+    letter-spacing: 0.02em;
+  }
+  .nav-links { display: flex; gap: 32px; list-style: none; }
+  .nav-links a {
+    text-decoration: none; color: var(--muted);
+    font-size: 0.82rem; letter-spacing: 0.12em; text-transform: uppercase;
+    transition: color 0.2s;
+  }
+  .nav-links a:hover { color: var(--ink); }
+
+  /* HERO */
+  .hero {
+    min-height: 100vh;
+    display: flex; flex-direction: column; justify-content: flex-end;
+    padding: 0 60px 80px;
+    position: relative;
+    overflow: hidden;
+    background: #1a1a18;
+  }
+  .hero-bg {
+    position: absolute; inset: 0;
+    background: linear-gradient(160deg, #2c2416 0%, #1a1a18 60%);
+  }
+  .hero-pattern {
+    position: absolute; inset: 0; opacity: 0.04;
+    background-image: repeating-linear-gradient(
+      45deg, #c8913a 0, #c8913a 1px, transparent 0, transparent 50%
+    );
+    background-size: 24px 24px;
+  }
+  .hero-number {
+    position: absolute; right: 60px; top: 50%;
+    transform: translateY(-50%);
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(160px, 22vw, 280px);
+    font-weight: 700;
+    color: rgba(200,145,58,0.08);
+    line-height: 1;
+    user-select: none;
+  }
+  .hero-tag {
+    display: inline-block;
+    font-size: 0.75rem; letter-spacing: 0.2em; text-transform: uppercase;
+    color: var(--accent); margin-bottom: 24px;
+    position: relative; z-index: 1;
+  }
+  .hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(2.8rem, 6vw, 5.5rem);
+    font-weight: 700; color: #faf9f6;
+    line-height: 1.1; max-width: 700px;
+    position: relative; z-index: 1;
+    animation: fadeUp 1s ease both;
+  }
+  .hero h1 em { font-style: italic; color: var(--accent); }
+  .hero-sub {
+    margin-top: 20px; color: rgba(250,249,246,0.55);
+    font-size: 1rem; max-width: 480px;
+    position: relative; z-index: 1;
+    animation: fadeUp 1s 0.15s ease both;
+  }
+  .hero-scroll {
+    position: absolute; bottom: 32px; left: 50%; transform: translateX(-50%);
+    display: flex; flex-direction: column; align-items: center; gap: 8px;
+    color: rgba(250,249,246,0.35); font-size: 0.7rem; letter-spacing: 0.15em;
+    text-transform: uppercase; z-index: 1;
+    animation: fadeIn 1s 0.6s ease both;
+  }
+  .scroll-line {
+    width: 1px; height: 40px; background: rgba(250,249,246,0.2);
+    animation: scrollPulse 2s ease-in-out infinite;
+  }
+
+  /* INTRO */
+  .intro {
+    padding: 100px 60px 60px;
+    display: grid; grid-template-columns: 1fr 1fr; gap: 80px;
+    align-items: center; max-width: 1100px; margin: 0 auto;
+  }
+  .intro-label {
+    font-size: 0.72rem; letter-spacing: 0.2em; text-transform: uppercase;
+    color: var(--accent); margin-bottom: 16px;
+  }
+  .intro h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.2rem; line-height: 1.25;
+  }
+  .intro p { color: var(--muted); margin-top: 20px; font-size: 0.97rem; }
+  .intro-stat { display: flex; gap: 40px; margin-top: 40px; }
+  .stat-item { display: flex; flex-direction: column; }
+  .stat-num {
+    font-family: 'Playfair Display', serif;
+    font-size: 2rem; font-weight: 700; color: var(--accent);
+    line-height: 1;
+  }
+  .stat-label { font-size: 0.75rem; color: var(--muted); margin-top: 4px; letter-spacing: 0.05em; }
+  .divider-block {
+    width: 60px; height: 1px; background: var(--accent); margin-bottom: 32px;
+  }
+  .intro-quote {
+    border-left: 2px solid var(--accent);
+    padding-left: 28px;
+  }
+  .intro-quote blockquote {
+    font-family: 'Playfair Display', serif;
+    font-style: italic; font-size: 1.35rem;
+    line-height: 1.55; color: var(--ink);
+  }
+  .intro-quote cite { display: block; margin-top: 16px; font-size: 0.78rem; color: var(--muted); letter-spacing: 0.08em; }
+
+  /* ARTICLES LIST */
+  .articles-section {
+    padding: 60px 60px 120px;
+    max-width: 1100px; margin: 0 auto;
+  }
+  .section-header {
+    display: flex; justify-content: space-between; align-items: baseline;
+    border-top: 1px solid var(--line); padding-top: 24px; margin-bottom: 60px;
+  }
+  .section-title { font-size: 0.72rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--muted); }
+  .section-count { font-family: 'Playfair Display', serif; font-size: 1.1rem; color: var(--accent); }
+
+  .articles-grid {
+    display: grid; grid-template-columns: 1fr 1fr; gap: 2px;
+  }
+
+  .article-card {
+    background: var(--card-bg);
+    padding: 44px 40px;
+    display: grid; grid-template-columns: 64px 1fr; gap: 28px;
+    align-items: start;
+    border: 1px solid var(--line);
+    margin: -1px;
+    cursor: pointer;
+    transition: background 0.2s, transform 0.25s;
+    text-decoration: none; color: inherit;
+    position: relative; overflow: hidden;
+  }
+  .article-card::after {
+    content: '';
+    position: absolute; bottom: 0; left: 0;
+    height: 2px; width: 0; background: var(--accent);
+    transition: width 0.3s ease;
+  }
+  .article-card:hover { background: #f7f5f0; }
+  .article-card:hover::after { width: 100%; }
+  .article-card:hover .card-number { color: var(--accent); }
+  .article-card:hover .card-arrow { opacity: 1; transform: translateX(0); }
+
+  .card-number {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.8rem; font-weight: 700;
+    color: var(--line); line-height: 1;
+    transition: color 0.2s;
+    padding-top: 4px;
+  }
+  .card-body {}
+  .card-region {
+    font-size: 0.68rem; letter-spacing: 0.18em; text-transform: uppercase;
+    color: var(--accent); margin-bottom: 8px;
+  }
+  .card-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.25rem; font-weight: 700;
+    line-height: 1.3; margin-bottom: 12px;
+  }
+  .card-desc { font-size: 0.88rem; color: var(--muted); line-height: 1.7; }
+  .card-tags { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 16px; }
+  .tag {
+    font-size: 0.68rem; letter-spacing: 0.1em; text-transform: uppercase;
+    padding: 4px 10px; border: 1px solid var(--line);
+    color: var(--muted); border-radius: 2px;
+  }
+  .card-arrow {
+    position: absolute; right: 28px; bottom: 28px;
+    font-size: 1.2rem; color: var(--accent);
+    opacity: 0; transform: translateX(-8px);
+    transition: opacity 0.2s, transform 0.2s;
+  }
+
+  /* FEATURED (card 1 - full width) */
+  .article-card.featured {
+    grid-column: 1 / -1;
+    grid-template-columns: 80px 1fr auto;
+    padding: 56px 48px;
+  }
+  .featured .card-number { font-size: 4rem; }
+  .featured .card-title { font-size: 1.6rem; }
+  .featured-img {
+    width: 200px; height: 140px; object-fit: cover;
+    background: linear-gradient(135deg, #c8913a22, #c8913a44);
+    border-radius: 2px; flex-shrink: 0;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 3rem;
+  }
+
+  /* FOOTER */
+  footer {
+    border-top: 1px solid var(--line);
+    padding: 48px 60px;
+    display: flex; justify-content: space-between; align-items: center;
+  }
+  .footer-logo {
+    font-family: 'Playfair Display', serif;
+    font-style: italic; font-size: 1.1rem;
+  }
+  .footer-note { font-size: 0.78rem; color: var(--muted); }
+
+  /* ANIMATIONS */
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  @keyframes fadeIn {
+    from { opacity: 0; } to { opacity: 1; }
+  }
+  @keyframes scrollPulse {
+    0%, 100% { transform: scaleY(1); opacity: 0.4; }
+    50% { transform: scaleY(0.6); opacity: 1; }
+  }
+
+  /* Stagger cards on load */
+  .article-card { animation: fadeUp 0.6s ease both; }
+  .article-card:nth-child(1) { animation-delay: 0.05s; }
+  .article-card:nth-child(2) { animation-delay: 0.1s; }
+  .article-card:nth-child(3) { animation-delay: 0.15s; }
+  .article-card:nth-child(4) { animation-delay: 0.2s; }
+  .article-card:nth-child(5) { animation-delay: 0.25s; }
+  .article-card:nth-child(6) { animation-delay: 0.3s; }
+  .article-card:nth-child(7) { animation-delay: 0.35s; }
+  .article-card:nth-child(8) { animation-delay: 0.4s; }
+  .article-card:nth-child(9) { animation-delay: 0.45s; }
+  .article-card:nth-child(10) { animation-delay: 0.5s; }
+  .article-card:nth-child(11) { animation-delay: 0.55s; }
+
+  @media (max-width: 768px) {
+    nav { padding: 16px 24px; }
+    .nav-links { display: none; }
+    .hero { padding: 0 24px 60px; }
+    .hero-number { display: none; }
+    .intro { padding: 60px 24px; grid-template-columns: 1fr; gap: 40px; }
+    .articles-section { padding: 40px 24px 80px; }
+    .articles-grid { grid-template-columns: 1fr; }
+    .article-card.featured { grid-template-columns: 64px 1fr; }
+    .featured-img { display: none; }
+    footer { flex-direction: column; gap: 12px; padding: 32px 24px; text-align: center; }
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <a href="#" class="nav-logo">เที่ยวไทย</a>
+  <ul class="nav-links">
+    <li><a href="#articles">จังหวัดทั้งหมด</a></li>
+    <li><a href="#">แผนที่</a></li>
+    <li><a href="#">เคล็ดลับ</a></li>
+    <li><a href="#">เกี่ยวกับ</a></li>
+  </ul>
+</nav>
+
+<section class="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-pattern"></div>
+  <div class="hero-number">10</div>
+  <span class="hero-tag">Travel Guide · 2024</span>
+  <h1>10 จังหวัดที่<br><em>ไม่ควรพลาด</em><br>ในประเทศไทย</h1>
+  <p class="hero-sub">สำรวจความงามที่หลากหลาย ตั้งแต่ชายฝั่งทะเลใสไปจนถึงดอยหิมะ วัดวาอาราม และวิถีชีวิตที่มีเอกลักษณ์ของแต่ละท้องถิ่น</p>
+  <div class="hero-scroll">
+    <div class="scroll-line"></div>
+    <span>เลื่อนดู</span>
+  </div>
+</section>
+
+<section class="intro">
+  <div>
+    <div class="intro-label">ทำไมต้องเที่ยวไทย</div>
+    <div class="divider-block"></div>
+    <h2>ประเทศที่มีทุกอย่าง<br>ที่นักเดินทางฝันถึง</h2>
+    <p>ไม่ว่าจะเป็นธรรมชาติ วัฒนธรรม อาหาร หรือความอบอุ่นของผู้คน ประเทศไทยมีให้สัมผัสอย่างครบถ้วน ในแต่ละจังหวัดซ่อนเรื่องราวที่รอให้คุณค้นพบ</p>
+    <div class="intro-stat">
+      <div class="stat-item">
+        <span class="stat-num">77</span>
+        <span class="stat-label">จังหวัด</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-num">6</span>
+        <span class="stat-label">ภูมิภาค</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-num">∞</span>
+        <span class="stat-label">ความทรงจำ</span>
+      </div>
+    </div>
+  </div>
+  <div class="intro-quote">
+    <blockquote>"การเดินทางไม่ได้พาคุณไปสู่สถานที่แปลกใหม่ แต่พาคุณกลับมาพบตัวเอง"</blockquote>
+    <cite>— มุมมองนักเดินทาง</cite>
+  </div>
+</section>
+
+<section class="articles-section" id="articles">
+  <div class="section-header">
+    <span class="section-title">รายชื่อจังหวัด</span>
+    <span class="section-count">01 — 10</span>
+  </div>
+
+  <div class="articles-grid">
+
+    <!-- 1 Chiang Mai -->
+    <a class="article-card featured" href="#">
+      <div class="card-number">01</div>
+      <div class="card-body">
+        <div class="card-region">ภาคเหนือ · เชียงใหม่</div>
+        <div class="card-title">เชียงใหม่ — เมืองดอกไม้และวัดพันแห่ง</div>
+        <div class="card-desc">เมืองหลวงแห่งภาคเหนือที่เต็มไปด้วยวัดวาอาราม บรรยากาศล้านนา ตลาดกลางคืนสุดคึกคัก และธรรมชาติสีเขียวของดอยสุเทพที่ยืนเด่นอยู่เหนือเมือง</div>
+        <div class="card-tags">
+          <span class="tag">วัด</span>
+          <span class="tag">ธรรมชาติ</span>
+          <span class="tag">อาหาร</span>
+          <span class="tag">ตลาดกลางคืน</span>
+        </div>
+      </div>
+      <div class="featured-img">🏯</div>
+      <div class="card-arrow">→</div>
+    </a>
+
+    <!-- 2 Krabi -->
+    <a class="article-card" href="#">
+      <div class="card-number">02</div>
+      <div class="card-body">
+        <div class="card-region">ภาคใต้ · กระบี่</div>
+        <div class="card-title">กระบี่ — สรวงสวรรค์ริมทะเลอันดามัน</div>
+        <div class="card-desc">หน้าผาหินปูนสูงตระหง่าน ชายหาดทรายขาวละเอียด และน้ำทะเลสีมรกตที่ใสราวกระจก</div>
+        <div class="card-tags">
+          <span class="tag">ทะเล</span>
+          <span class="tag">ไต่หน้าผา</span>
+          <span class="tag">เกาะ</span>
+        </div>
+      </div>
+      <div class="card-arrow">→</div>
+    </a>
+
+    <!-- 3 Bangkok -->
+    <a class="article-card" href="#">
+      <div class="card-number">03</div>
+      <div class="card-body">
+        <div class="card-region">ภาคกลาง · กรุงเทพมหานคร</div>
+        <div class="card-title">กรุงเทพฯ — มหานครที่ไม่เคยหลับใหล</div>
+        <div class="card-desc">วัดทอง ตึกระฟ้า ตลาดลอยน้ำ สตรีทฟู้ดสุดอร่อย และชีวิตกลางคืนที่ไม่มีที่ไหนเหมือน</div>
+        <div class="card-tags">
+          <span class="tag">วัฒนธรรม</span>
+          <span class="tag">ช้อปปิ้ง</span>
+          <span class="tag">อาหาร</span>
+        </div>
+      </div>
+      <div class="card-arrow">→</div>
+    </a>
+
+    <!-- 4 Phuket -->
+    <a class="article-card" href="#">
+      <div class="card-number">04</div>
+      <div class="card-body">
+        <div class="card-region">ภาคใต้ · ภูเก็ต</div>
+        <div class="card-title">ภูเก็ต — มุกแห่งอันดามัน</div>
+        <div class="card-desc">เกาะใหญ่ที่สุดของไทย ผสานระหว่างชายหาดสวยงาม ย่านเมืองเก่าชิโน-โปรตุกีส และรีสอร์ทหรูระดับโลก</div>
+        <div class="card-tags">
+          <span class="tag">รีสอร์ท</span>
+          <span class="tag">ดำน้ำ</span>
+          <span class="tag">เมืองเก่า</span>
+        </div>
+      </div>
+      <div class="card-arrow">→</div>
+    </a>
+
+    <!-- 5 Sukhothai -->
+    <a class="article-card" href="#">
+      <div class="card-number">05</div>
+      <div class="card-body">
+        <div class="card-region">ภาคเหนือตอนล่าง · สุโขทัย</div>
+        <div class="card-title">สุโขทัย — รุ่งอรุณแห่งความสุข</div>
+        <div class="card-desc">เมืองหลวงแห่งแรกของไทย ที่ซึ่งพระพุทธรูปหินยืนตระหง่าม อาณาจักรเก่าแก่ที่ถูกประกาศเป็นมรดกโลก</div>
+        <div class="card-tags">
+          <span class="tag">มรดกโลก</span>
+          <span class="tag">ประวัติศาสตร์</span>
+          <span class="tag">โบราณสถาน</span>
+        </div>
+      </div>
+      <div class="card-arrow">→</div>
+    </a>
+
+    <!-- 6 Koh Samui -->
+    <a class="article-card" href="#">
+      <div class="card-number">06</div>
+      <div class="card-body">
+        <div class="card-region">ภาคใต้ · สุราษฎร์ธานี</div>
+        <div class="card-title">เกาะสมุย — ความหรูของอ่าวไทย</div>
+        <div class="card-desc">เกาะมะพร้าวที่กลายเป็นจุดหมายระดับนานาชาติ ด้วยวิลล่าพูลวิว น้ำตกนาเมือง และเทศกาลพระจันทร์เต็มดวง</div>
+        <div class="card-tags">
+          <span class="tag">เกาะ</span>
+          <span class="tag">ผ่อนคลาย</span>
+          <span class="tag">สปา</span>
+        </div>
+      </div>
+      <div class="card-arrow">→</div>
+    </a>
+
+    <!-- 7 Ayutthaya -->
+    <a class="article-card" href="#">
+      <div class="card-number">07</div>
+      <div class="card-body">
+        <div class="card-region">ภาคกลาง · พระนครศรีอยุธยา</div>
+        <div class="card-title">อยุธยา — อาณาจักรที่ยิ่งใหญ่</div>
+        <div class="card-desc">เมืองหลวงเก่าที่รุ่งเรืองมาเป็นเวลา 417 ปี ปัจจุบันเป็นมรดกโลกที่มีพระปรางค์และพระพุทธรูปที่มีเอกลักษณ์</div>
+        <div class="card-tags">
+          <span class="tag">มรดกโลก</span>
+          <span class="tag">วัด</span>
+          <span class="tag">ใกล้กรุงเทพ</span>
+        </div>
+      </div>
+      <div class="card-arrow">→</div>
+    </a>
+
+    <!-- 8 Chiang Rai -->
+    <a class="article-card" href="#">
+      <div class="card-number">08</div>
+      <div class="card-body">
+        <div class="card-region">ภาคเหนือ · เชียงราย</div>
+        <div class="card-title">เชียงราย — ดินแดนแห่งวัดสีขาว</div>
+        <div class="card-desc">บ้านเกิดของศิลปะร่วมสมัย ที่มีวัดร่องขุ่นสีขาวบริสุทธิ์ วัดร่องเสือเต้นสีน้ำเงิน และทุ่งดอกชาแดง</div>
+        <div class="card-tags">
+          <span class="tag">วัด</span>
+          <span class="tag">ศิลปะ</span>
+          <span class="tag">ชา</span>
+        </div>
+      </div>
+      <div class="card-arrow">→</div>
+    </a>
+
+    <!-- 9 Pai -->
+    <a class="article-card" href="#">
+      <div class="card-number">09</div>
+      <div class="card-body">
+        <div class="card-region">ภาคเหนือ · แม่ฮ่องสอน</div>
+        <div class="card-title">ปาย — หุบเขาของนักเดินทาง</div>
+        <div class="card-desc">เมืองเล็กในหุบเขาที่กลายเป็นสัญลักษณ์ของวิถีชีวิตอิสระ หมอก ดอกไม้ กาแฟ และบรรยากาศโบฮีเมียน</div>
+        <div class="card-tags">
+          <span class="tag">ธรรมชาติ</span>
+          <span class="tag">กาแฟ</span>
+          <span class="tag">วิถีชีวิต</span>
+        </div>
+      </div>
+      <div class="card-arrow">→</div>
+    </a>
+
+    <!-- 10 Kanchanaburi -->
+    <a class="article-card" href="#">
+      <div class="card-number">10</div>
+      <div class="card-body">
+        <div class="card-region">ภาคตะวันตก · กาญจนบุรี</div>
+        <div class="card-title">กาญจนบุรี — แม่น้ำ ป่า และประวัติศาสตร์</div>
+        <div class="card-desc">ดินแดนที่ซึ่งแม่น้ำแควไหลผ่าน สะพานข้ามแม่น้ำแคว น้ำตกเอราวัณสายรุ้ง และผืนป่าอันสมบูรณ์รอให้สำรวจ</div>
+        <div class="card-tags">
+          <span class="tag">ประวัติศาสตร์</span>
+          <span class="tag">น้ำตก</span>
+          <span class="tag">ล่องแพ</span>
+        </div>
+      </div>
+      <div class="card-arrow">→</div>
+    </a>
+
+  </div>
+</section>
+
+<footer>
+  <div class="footer-logo">เที่ยวไทย</div>
+  <div class="footer-note">สำรวจ · สัมผัส · จดจำ — เพราะทุกการเดินทางคือเรื่องราว</div>
+</footer>
+
+</body>
+</html>
